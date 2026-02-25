@@ -1,0 +1,266 @@
+*{
+    padding: 0px;/*enléve tous les espaces intérieurs*/
+    margin: 0px;/*enléve tous les espaces extérieurs*/
+}
+body{
+    padding: 20px;/*ajoute un espace intérieur de 20px de la page*/
+    border: 2px solid brown;/**/
+    margin-top: 20px;/*ajoute un espace au-dessus du body*/
+    height: 1200px;
+}
+
+header{
+    display: flex;/*met les élements en ligne*/
+    justify-content: space-between;/*espace entres les élements gauche et droite*/
+    padding: 10px 30px;/*10px= haut/ bas , 30px=gauche/ droite*/
+    align-items: center;/*centre verticalement*/
+    width: 70%;/*largeur*/
+    margin: 5px auto;/*5px= haut/ bas , auto= horizontalement*/
+    box-shadow: 0px 0px 4px black;/*ombre*/
+    background-color: white;/*fond blanc*/
+    border-radius: 30px;/*ça reduis les bords ou coins*/
+    position: relative;/*permet de déplacer l'élement*/
+    bottom: 30px;/*remonte le header*/
+}
+nav ul {
+    display: flex;/*met les élements en ligne*/
+    list-style: none;/*enlève les points de la liste*/
+    gap: 25px;/*espaces entre les élements*/
+}
+nav ul li a, header a {
+    text-decoration: none;/*enlève les soulignement des liens*/
+    color: black;/*couleur noire*/
+    font-size: 20px;/*taille de texte*/
+}
+nav ul li a:hover{/* quand souris passe dessus ça change de couleur en */
+    color:#9A7F64;
+}
+.compatto{
+    font-size: 30px;/*taille de texte(texte grand)*/
+}
+.compatto span{
+    color: #9A7F64;/*changer la couleur du texte en marron*/
+}
+nav+a{
+    background-color:#9A7F64;/*fond marron*/
+    padding: 10px 12px;/*10px= haut/ bas , 12px=gauche/ droite*/
+    color: white;/*texte blanc*/
+    border-radius: 8px;/*ça reduis les bords ou coins*/
+}
+.section1{
+    background-image: url("image/FOD.webp");/*met une image en fond*/
+    background-size: cover;/*l'image remplit tout*/
+    min-height: 400px;/*hauteur minimum*/
+    background-position: center;/*centrer l'image*/
+    padding-bottom: 0px;/*pas d'espaces en bas*/
+    width: 95%;/*la largeur*/
+    margin: 10px auto;/*centre horizontalement */
+    border-radius: 25px;/*ça reduis les bords ou coins*/
+    display: flex;/*active flex*/
+    flex-direction: column;/* met les élements en colonne ( vertical)*/
+    justify-content: space-between;/*espaces entre haut et bas*/
+    
+}
+.dv{
+    display: flex;/*élement en ligne*/
+    margin-bottom: 40px;/*espaces en bas*/
+    justify-content: center;/*centre horizontalement*/
+}
+.section1div1,.section1div2{
+    width: 40%;/*les deux div prend 40% de largeur*/
+}
+.section1div1 p{
+    color: white;/*texte blanc*/
+    font-size: 35px;/*texte grand*/
+}
+.section1div1{
+    display: flex;/*met les élements en ligne*/
+    align-items: flex-end;/*alignes les élements en bas verticalement*/
+}
+.section1div2 {
+    display: flex;/*met les élements en ligne*/
+    flex-direction: column;/* met les élements en colonne ( vertical)*/
+    gap: 20px;/*espaces entre les élements*/
+}
+.section1div2 p{
+    color: white;/*texte blanc*/
+    font-size: 20px;/*texte grand*/
+}
+.section1div2 a{
+    background-color: white;/*fond blanc*/
+    width: 50%;/*largeur*/
+    text-align: center;/*centre le texte horizontalement*/
+    text-decoration: none;/*enlève les soulignement des liens*/
+    color:#9A7F64;/*couleur du texte(texte marron)*/
+    border-radius: 5px;/*ça reduis les bords ou coins*/
+    padding: 5px;/*5px= haut/ bas espace intérieur*/
+    font-weight: bold;/*en gras*/
+
+}
+.section2{
+    display: flex;
+    width: 85%;
+    margin: 0px auto;
+    padding: 5px;
+    gap: 25px;
+    
+}
+.div1{
+    display: flex;
+    background-color: rgb(170, 144, 117);
+    padding: 10px;
+    border-radius: 6px;
+    gap: 40px;
+    width: 40%;
+    
+}
+.grand_dv{
+    border-radius: 6px;
+    width: 100%;
+    background-color: rgb(241, 234, 226);
+    display: flex;
+
+}
+.div2{
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+.div2 span{
+    color: white;
+}
+.sp{
+    font-size: 25px;
+    font-weight: bold;
+}
+.div3{
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+.fa-globe{
+    font-size: 45px;
+    color: white;
+}
+.p1{
+    color: white;
+}
+.p2{
+    text-align: right;
+}
+.p3{
+    color: #9A7F64;
+    font-weight: bold;
+}
+.p5{
+    font-weight: bold;
+    font-size: 25px;
+}
+.div4{
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    background-color:rgb(241, 234, 226);
+    border-radius: 6px 0px 0px 6px ;
+
+
+}
+.img{
+    width: 50%;
+    background: url("image/gh.jpeg") repeat fixed center;
+    border-radius: 100px 6px 6px 100px ;
+    padding-right: 90px;
+    border-left:rgb(225, 215, 203) solid 10px ;
+
+}
+.section3{
+    width: 85%;
+    margin: 20px auto;
+    padding: 20px;
+    min-height:320px;
+}
+.droite{
+    background:url("image/home.jpg") repeat fixed center;
+    width: 100%;
+    border-radius: 5px;
+}
+.droite1{
+    background:url("image/gh.jpeg") repeat fixed center;
+    width: 100%;
+    border-radius: 5px;
+}
+.droite2{
+    background:url("image/ec687707-9c5b-4e3d-8e3f-d8d3a666e944.jpg") repeat fixed center;
+    width: 100%;
+    border-radius: 5px;
+}
+.droite3{
+    background:url("image/home.jpg") repeat fixed center;
+    width: 100%;
+    border-radius: 5px;
+}
+.droite4{
+    background:url("image/gh.jpeg") repeat fixed center;
+    width: 100%;
+    border-radius: 5px;
+}
+
+.dv5{
+    display: flex;
+    position: relative;
+    bottom: 10px;
+    box-shadow: 0px 0px 2px black;
+    background-color: rgb(225, 215, 203);
+}
+.gauche{
+    width: 45%;
+    padding: 20px;
+}
+.gauche1{
+    width: 50%;
+    height: 30px;
+}
+.gd{
+    display: flex;
+}
+.span5{
+    font-size: 50px;
+    color: rgb(36, 36, 163);
+}
+.Support{
+    color: rgb(123, 93, 12);
+}
+span{
+    color: black;
+}
+.dvc{
+    margin-top: 50px;
+}
+.dv2{
+    position: relative;
+    bottom: 10px;
+    box-shadow: 0px 0px 2px black;
+    height: 20px;
+    background-color: rgb(225, 225, 225);
+}
+.dv3{
+    position: relative;
+    bottom: 10px;
+    box-shadow: 0px 0px 2px black;
+    height: 20px;
+    background-color: rgb(225, 225, 225);
+}
+.dv4{
+    position: relative;
+    bottom: 10px;
+    box-shadow: 0px 0px 2px black;
+    height: 20px;
+    background-color: rgb(225, 225, 225);
+}
+.dv1{
+    box-shadow: 0px 0px 2px black;
+    border-radius: 2px;
+    height: 20px;
+    background-color: rgb(225, 225, 225);
+}
